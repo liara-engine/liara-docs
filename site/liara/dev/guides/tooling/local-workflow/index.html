@@ -158,7 +158,7 @@
 <p>The subcommands are <code dir="auto">verify</code>, <code dir="auto">setup</code>, <code dir="auto">build</code>, <code dir="auto">test</code>, <code dir="auto">launch</code>, <code dir="auto">clean</code> and <code dir="auto">check</code>.</p>
 <p><code dir="auto">launch</code> passes everything after <code dir="auto">--</code> to the launcher, as in <code dir="auto">./scripts/liara.sh launch -- --gpu 6800</code>. The launcher takes three options:</p>
 <ul>
-<li><code dir="auto">--smoke</code> loads and negotiates every module and creates the core and platform instances, then stops, with no window and no GPU. It is what the <code dir="auto">launcher_smoke</code> test runs in CI.</li>
+<li><code dir="auto">--smoke</code> loads and negotiates every module and creates the core and platform instances, then stops, with no window and no GPU. It is what the <code dir="auto">launcher_smoke</code> test runs in CI. <code dir="auto">launcher_refuses_abi_mismatch</code> runs it too, on a launcher built against stub modules, one of which targets the next major of the ABI, and requires a refusal before any of them is called.</li>
 <li><code dir="auto">--gpu &lt;name&gt;</code> passes <code dir="auto">&lt;name&gt;</code> to the renderer as its preferred GPU, which <a href="../../modules/renderer/">liara-renderer</a> describes. The renderer logs every GPU it could use, so the names to pass are on screen after one run.</li>
 <li><code dir="auto">--frames &lt;count&gt;</code> stops after that many frames, through the same shutdown as closing the window.</li>
 </ul>
