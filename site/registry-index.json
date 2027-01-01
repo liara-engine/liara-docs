@@ -507,7 +507,7 @@
       "deployed": true,
       "description": "A Vulkan renderer for the Liara Engine.",
       "kind": "module",
-      "latest": "0.1.2",
+      "latest": "0.2.0",
       "versions": {
         "dev": {
           "abi": [
@@ -722,10 +722,50 @@
               "INCOMPATIBLE"
             ]
           }
+        },
+        "0.2.0": {
+          "abi": [
+            "0.3.0"
+          ],
+          "note": "Draw simple triangles using a render packet",
+          "deployed": false,
+          "compat": {
+            "0.3.0": [
+              "EXACT"
+            ],
+            "0.2.5": [
+              "INCOMPATIBLE"
+            ],
+            "0.2.4": [
+              "INCOMPATIBLE"
+            ],
+            "0.2.3": [
+              "INCOMPATIBLE"
+            ],
+            "0.2.2": [
+              "INCOMPATIBLE"
+            ],
+            "0.2.1": [
+              "INCOMPATIBLE"
+            ],
+            "0.2.0": [
+              "INCOMPATIBLE"
+            ],
+            "0.1.1": [
+              "INCOMPATIBLE"
+            ],
+            "0.1.0": [
+              "INCOMPATIBLE"
+            ],
+            "0.0.1": [
+              "INCOMPATIBLE"
+            ]
+          }
         }
       },
       "order": [
         "dev",
+        "0.2.0",
         "0.1.2",
         "0.1.1",
         "0.1.0",
