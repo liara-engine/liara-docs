@@ -811,7 +811,7 @@
       "deployed": true,
       "description": "Window, input devices, OS signals and timing for the Liara Engine.",
       "kind": "module",
-      "latest": "0.0.0",
+      "latest": "0.1.0",
       "versions": {
         "dev": {
           "abi": [
@@ -832,15 +832,15 @@
             "0.0.1": []
           }
         },
-        "0.0.0": {
+        "0.1.0": {
           "abi": [
-            "0.2.1"
+            "0.3.0"
           ],
-          "note": "Skeleton: the module reports itself and nothing else",
+          "note": "Window, lifecycle, shutdown and time",
           "deployed": false,
           "compat": {
             "0.3.0": [
-              "INCOMPATIBLE"
+              "EXACT"
             ],
             "0.2.5": [
               "INCOMPATIBLE"
@@ -855,10 +855,10 @@
               "INCOMPATIBLE"
             ],
             "0.2.1": [
-              "EXACT"
+              "INCOMPATIBLE"
             ],
             "0.2.0": [
-              "COMPATIBLE"
+              "INCOMPATIBLE"
             ],
             "0.1.1": [
               "INCOMPATIBLE"
@@ -874,7 +874,7 @@
       },
       "order": [
         "dev",
-        "0.0.0"
+        "0.1.0"
       ]
     }
   ]
