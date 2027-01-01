@@ -75,7 +75,7 @@
       "deployed": true,
       "description": "The C ABI contracts shared by every module.",
       "kind": "contract",
-      "latest": "0.2.5",
+      "latest": "0.3.0",
       "versions": {
         "dev": {
           "abi": null,
