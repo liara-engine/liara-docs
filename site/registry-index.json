@@ -453,7 +453,7 @@
             "0.3.0"
           ],
           "note": null,
-          "deployed": false,
+          "deployed": true,
           "compat": {
             "0.3.0": [
               "EXACT"
