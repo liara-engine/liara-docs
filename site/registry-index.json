@@ -837,7 +837,7 @@
             "0.3.0"
           ],
           "note": "Window, lifecycle, shutdown and time",
-          "deployed": false,
+          "deployed": true,
           "compat": {
             "0.3.0": [
               "EXACT"
