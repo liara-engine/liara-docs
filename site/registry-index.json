@@ -728,7 +728,7 @@
             "0.3.0"
           ],
           "note": "Draw simple triangles using a render packet",
-          "deployed": false,
+          "deployed": true,
           "compat": {
             "0.3.0": [
               "EXACT"
