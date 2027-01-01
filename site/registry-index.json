@@ -130,7 +130,7 @@
         "0.3.0": {
           "abi": null,
           "note": "First version capable of drawing a triangle.",
-          "deployed": false
+          "deployed": true
         }
       },
       "order": [
