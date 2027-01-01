@@ -244,8 +244,9 @@ cut a release. It never names a pre-release.</li>
 <code dir="auto">dev</code> may name one, when the module is being built against an ABI alpha.</li>
 <li>A version’s <code dir="auto">note</code> (<code dir="auto">"LTS"</code>, <code dir="auto">"security fixes only"</code>) is shown under it in
 the version dropdown.</li>
-<li><code dir="auto">kind</code> takes precedence over the module’s <code dir="auto">is_abi</code> / <code dir="auto">meta</code> flags in the
-registry, which become informational once a module ships a v2 manifest.</li>
+<li><code dir="auto">kind</code> is the only place a module’s role is written. The registry does not
+repeat it, and the <code dir="auto">contract</code> is what every other module’s <code dir="auto">abi</code> is judged
+against.</li>
 </ul></div><div id="tab-panel-0-1" aria-labelledby="tab-0-1" role="tabpanel" hidden><p>Validated against <code dir="auto">module-manifest.schema.json</code>. No <code dir="auto">manifest_version</code> or
 <code dir="auto">kind</code>, so nothing in it says what the repository is to the ABI.
 Documented here because published tags still carry it, not because it is a
@@ -279,7 +280,7 @@ the manifest it was built with until someone rebuilds it.</p>
 </tr>
 <tr>
 <td>—</td>
-<td><code dir="auto">"kind"</code>, which supersedes the registry’s <code dir="auto">is_abi</code> and <code dir="auto">meta</code> flags</td>
+<td><code dir="auto">"kind"</code>, what the repository is</td>
 </tr>
 <tr>
 <td>—</td>
