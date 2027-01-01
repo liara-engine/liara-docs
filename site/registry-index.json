@@ -120,10 +120,16 @@
           "abi": null,
           "note": null,
           "deployed": true
+        },
+        "0.3.0": {
+          "abi": null,
+          "note": "First version capable of drawing a triangle.",
+          "deployed": false
         }
       },
       "order": [
         "dev",
+        "0.3.0",
         "0.2.5",
         "0.2.4",
         "0.2.3",
@@ -151,6 +157,7 @@
           "note": null,
           "deployed": true,
           "compat": {
+            "0.3.0": [],
             "0.2.5": [],
             "0.2.4": [],
             "0.2.3": [],
@@ -169,6 +176,9 @@
           "note": null,
           "deployed": false,
           "compat": {
+            "0.3.0": [
+              "DEGRADED"
+            ],
             "0.2.5": [
               "DEGRADED"
             ],
@@ -205,6 +215,9 @@
           "note": null,
           "deployed": false,
           "compat": {
+            "0.3.0": [
+              "DEGRADED"
+            ],
             "0.2.5": [
               "DEGRADED"
             ],
@@ -241,6 +254,9 @@
           "note": null,
           "deployed": false,
           "compat": {
+            "0.3.0": [
+              "DEGRADED"
+            ],
             "0.2.5": [
               "COMPATIBLE"
             ],
@@ -277,6 +293,9 @@
           "note": null,
           "deployed": false,
           "compat": {
+            "0.3.0": [
+              "DEGRADED"
+            ],
             "0.2.5": [
               "COMPATIBLE"
             ],
@@ -313,6 +332,9 @@
           "note": null,
           "deployed": false,
           "compat": {
+            "0.3.0": [
+              "DEGRADED"
+            ],
             "0.2.5": [
               "COMPATIBLE"
             ],
@@ -349,6 +371,9 @@
           "note": null,
           "deployed": false,
           "compat": {
+            "0.3.0": [
+              "DEGRADED"
+            ],
             "0.2.5": [
               "COMPATIBLE"
             ],
@@ -385,6 +410,9 @@
           "note": null,
           "deployed": true,
           "compat": {
+            "0.3.0": [
+              "DEGRADED"
+            ],
             "0.2.5": [
               "COMPATIBLE"
             ],
@@ -442,6 +470,7 @@
           "note": null,
           "deployed": true,
           "compat": {
+            "0.3.0": [],
             "0.2.5": [],
             "0.2.4": [],
             "0.2.3": [],
@@ -460,6 +489,9 @@
           "note": null,
           "deployed": false,
           "compat": {
+            "0.3.0": [
+              "DEGRADED"
+            ],
             "0.2.5": [
               "DEGRADED"
             ],
@@ -496,6 +528,9 @@
           "note": null,
           "deployed": false,
           "compat": {
+            "0.3.0": [
+              "DEGRADED"
+            ],
             "0.2.5": [
               "DEGRADED"
             ],
@@ -532,6 +567,9 @@
           "note": null,
           "deployed": false,
           "compat": {
+            "0.3.0": [
+              "DEGRADED"
+            ],
             "0.2.5": [
               "COMPATIBLE"
             ],
@@ -568,6 +606,9 @@
           "note": null,
           "deployed": true,
           "compat": {
+            "0.3.0": [
+              "DEGRADED"
+            ],
             "0.2.5": [
               "COMPATIBLE"
             ],
@@ -604,6 +645,9 @@
           "note": null,
           "deployed": true,
           "compat": {
+            "0.3.0": [
+              "DEGRADED"
+            ],
             "0.2.5": [
               "COMPATIBLE"
             ],
@@ -730,6 +774,7 @@
           "note": null,
           "deployed": true,
           "compat": {
+            "0.3.0": [],
             "0.2.5": [],
             "0.2.4": [],
             "0.2.3": [],
@@ -748,6 +793,9 @@
           "note": "Skeleton: the module reports itself and nothing else",
           "deployed": false,
           "compat": {
+            "0.3.0": [
+              "DEGRADED"
+            ],
             "0.2.5": [
               "COMPATIBLE"
             ],
