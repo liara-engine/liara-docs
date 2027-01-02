@@ -910,10 +910,50 @@
               "INCOMPATIBLE"
             ]
           }
+        },
+        "0.1.1": {
+          "abi": [
+            "0.3.0"
+          ],
+          "note": "The shared archive for Windows ships SDL3.dll",
+          "deployed": false,
+          "compat": {
+            "0.3.0": [
+              "EXACT"
+            ],
+            "0.2.5": [
+              "INCOMPATIBLE"
+            ],
+            "0.2.4": [
+              "INCOMPATIBLE"
+            ],
+            "0.2.3": [
+              "INCOMPATIBLE"
+            ],
+            "0.2.2": [
+              "INCOMPATIBLE"
+            ],
+            "0.2.1": [
+              "INCOMPATIBLE"
+            ],
+            "0.2.0": [
+              "INCOMPATIBLE"
+            ],
+            "0.1.1": [
+              "INCOMPATIBLE"
+            ],
+            "0.1.0": [
+              "INCOMPATIBLE"
+            ],
+            "0.0.1": [
+              "INCOMPATIBLE"
+            ]
+          }
         }
       },
       "order": [
         "dev",
+        "0.1.1",
         "0.1.0"
       ]
     }
