@@ -916,7 +916,7 @@
             "0.3.0"
           ],
           "note": "The shared archive for Windows ships SDL3.dll",
-          "deployed": false,
+          "deployed": true,
           "compat": {
             "0.3.0": [
               "EXACT"
